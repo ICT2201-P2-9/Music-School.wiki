@@ -1,6 +1,12 @@
-This is a Web-based Application for workload management for managing staff in a Music School
+Balancing an employee’s workload is always challenging and a sensitive topic in the workplace. With
+the ever desire to improve work-life balance and make the workplace environment more conducive
+and attractive (Guest. 2002), companies are often looking for tools that can ease their workload
+management as work-life balance is a cycle (Lupu & Ruiz-Castro, 2021).
 
-* Consists of two roles (Staff, Manager, [IT Administrator?])
+Hence, a web-based application for workload management system is needed for strengthening company's manpower requirements and efficient workload  planning and assignment to employees by the administrative staffs. 
+
+Role Based Access Control (RBAC) will be implemented for the role of manager and staff to allow the staff to indicate their availability and preferences and manager to allocate staff based on their availability. 
+
 
 * Features required:
 1. Dashboard for manager to see staff workload on the landing page (top three staff with lowest workload should be shown, and highlight all staff with over 40 hours of job allocated)
