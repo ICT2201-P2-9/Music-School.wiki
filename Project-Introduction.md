@@ -1,7 +1,7 @@
 # Background Information
 Balancing an employee’s workload is always challenging and a sensitive topic in the workplace. With the ever desire to improve work-life balance and make the workplace environment more conducive and attractive (Guest. 2002), companies are often looking for tools that can ease their workload management as work-life balance is a cycle (Lupu & Ruiz-Castro, 2021).
 
-# Purpose/Objective
+# Objective
 The objective of this project is to create a web based workload management system coded in (?) which shows the overview of the company’s manpower strength at any time and informative availability of employees and engagement.
 
 # Features
