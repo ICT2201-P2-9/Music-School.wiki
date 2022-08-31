@@ -8,7 +8,7 @@ The objective of this project is to create a web based workload management syste
 Role Based Access Control (RBAC) will be implemented for the workload management system. This system would include two roles: Manager and Staff. The mentioned roles can perform specific actions on the system based on the features defined.
 
 These features include: 
-* 1. Dashboard for manager to see staff workload on the landing page 
+* Dashboard for manager to see staff workload on the landing page 
 Top three staff with lowest workload are displayed in the system
 Staff with over 40 hours of job allocated are highlighted in the system
 Allow managers to allocate jobs to staff one week at a time 
