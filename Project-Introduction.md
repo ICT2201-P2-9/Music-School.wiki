@@ -1,4 +1,4 @@
-* Must be a Web-based Application for human resource management
+This is a Web-based Application for workload management for managing staff in a Music School
 
 * Consists of two roles (Staff, Manager, [IT Administrator?])
 
