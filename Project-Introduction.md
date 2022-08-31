@@ -23,5 +23,5 @@ These features include:
 # Methods
 We intend to follow the Rational Unified Process which is use case and architecture centric. It is a framework for medium to large projects with tight schedules and does not need all requirements to be made known at the beginning. 
 
-# Tools/ Programming Language used?
+# Tools / Programming Language used?
 https://www.mongodb.com/mean-stack  / https://www.mongodb.com/mern-stack 
